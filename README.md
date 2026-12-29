@@ -27,9 +27,10 @@ and building projects to improve my skills.
 - Learn new technologies.
 - Work on more interesting projects.
 
-### 📫 Connect With Me
+### 🌐 Connect With Me
 
-- GitHub: @rprathamesh2008-design
+- GitHub: [@rprathamesh2008-design](https://github.com/rprathamesh2008-design)
+- Portfolio: [Visit My Website](https://rprathamesh2008-design.github.io/My-Portfolio-/)
 
 ---
 
